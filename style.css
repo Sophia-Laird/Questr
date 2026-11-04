@@ -28,6 +28,9 @@ body{
 
 nav{
   margin: 10px 5px;
+  justify-content: center;
+  gap: 5px;
+  display: flex;
 }
 
 p{
@@ -55,8 +58,4 @@ tr{
 
 td{
   width: 33%;
-}
-
-.picture:hover{
-
 }
