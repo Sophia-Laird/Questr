@@ -23,7 +23,7 @@ canvas.height = 150;
 function loadXPBar(){
     //find ratio and width 
     ratio = xp/totalXP;
-    xp_width =  xp_bar_width * ratio;
+    xp_width =  xp_bar_width * ratio -5;
     console.log(xp_width);
 
     if (xp>totalXP){
@@ -34,6 +34,7 @@ function loadXPBar(){
     }
 
     if (xp == 0){
+        xp_width = 0;
         ctx.lineWidth = 4;
         ctx.strokeStyle = "#1B5E20";
         ctx.strokeRect(100,10,xp_bar_width,xp_bar_height);
@@ -42,7 +43,6 @@ function loadXPBar(){
     ctx.lineWidth = 4;
     ctx.fillStyle = "#fbffbe";
     ctx.fillRect(104,14,xp_width,xp_height);
-    
 }
 
 function addXP(event){

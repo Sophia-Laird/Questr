@@ -1,29 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Cuprum:ital,wght@0,400..700;1,400..700&family=Eagle+Lake&display=swap');
 
-.cuprum-UI {
-  font-family: "Cuprum", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 30;
-  font-style: normal;
-}
-
-.button{
-  display: inline-block;
-  padding: 10px 16px;
-  background: #1B5E20;
-  color: #fff;
-  text-decoration: none;
-  border-radius: 4px;
-}
-
-
 a{
   color: #fbffbe;
+}
+
+header{
+  position: sticky;
+  padding: 5px 10px;
 }
 
 body{
   font-family: cuprum; 
   background-color: #e5f8e4;
+  position: relative;
+  margin:0;
 }
 
 nav{
@@ -45,6 +35,16 @@ section{
   margin: 20px 10px;
 }
 
+footer{
+  background-color: #e5f8e4;
+  padding: auto;
+  position: sticky;
+  bottom: 0px;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+
 h2{
   text-align: center;
   color:#1B5E20;
@@ -58,4 +58,38 @@ tr{
 
 td{
   width: 33%;
+}
+
+.cuprum-UI {
+  font-family: "Cuprum", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 30;
+  font-style: normal;
+}
+
+.button{
+  display: inline-block;
+  padding: 10px 16px;
+  background: #1B5E20;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.return-home{
+  width: auto;
+  margin: 10px;
+}
+
+#spi-header{
+  top: -20px;
+  background-color:#fbffbe;
+}
+
+#addXP{
+  margin: 0 20px;
+}
+
+#xp{
+  z-index: 10px;
 }
